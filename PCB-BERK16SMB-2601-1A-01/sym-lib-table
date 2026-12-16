@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "PCB-BERK16SMB-2601-1A-01-altium-import")(type "KiCad")(uri "${KIPRJMOD}/PCB-BERK16SMB-2601-1A-01-altium-import.kicad_sym")(options "")(descr ""))
+)

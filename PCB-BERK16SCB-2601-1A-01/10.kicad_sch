@@ -1,0 +1,14 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "481189fe-8dd3-471f-a620-6d37bc34ff54")
+	(paper "A4")
+	(title_block
+		(title "PCB-BERK116SCB-2601-1A-01")
+		(date "2025-12-30")
+		(rev "REV1A")
+		(company "Bacancy Systems Pvt Ltd")
+	)
+	(lib_symbols)
+)

@@ -1,0 +1,24 @@
+"","Sourced","Placed","References","Value","Footprint","Quantity"
+1,"","","C5, C6","0.1uF 100V 0603","C_0603_1608Metric",2
+2,"","","C7","0.1uF 25V 0603","C_0603_1608Metric",1
+3,"","","R19, R21, R23, R27, R29, R31","5R 0603","R_0603_1608Metric",6
+4,"","","R1, R37","0R 0603","R_0603_1608Metric",2
+5,"","","R2, R3","10K 0603","R_0603_1608Metric",2
+6,"","","R7, R8","1K","R_2512_6332Metric",2
+7,"","","R39, R40","100R 0603","R_0603_1608Metric",2
+8,"","","R5","10R","R_0603_1608Metric",1
+9,"","","R6","10K","R_0603_1608Metric",1
+10,"","","R16","10R 0603","R_0603_1608Metric",1
+11,"","","R24","1M 0603","R_0603_1608Metric",1
+12,"","","R25","560R","R_2512_6332Metric",1
+13,"","","D2","DIODE ZENER 16V 500MW SOD123","D_SOD-123",1
+14,"","","D4","Diode, Ultrafast, 200 V, 3 A, SMC","D_SMC",1
+15,"","","U1","UCC27524AD","SOIC-8_3.9x4.9mm_P1.27mm",1
+16,"","","Q4, Q6, Q8, Q10, Q11, Q13, Q15","IAUCN10S7N021","INF-PG-TDSON-8-33-V",7
+17,"","","Q1","MMBT2222A","SOT-23",1
+18,"","","Q2","AO3401A","SOT-23-3",1
+19,"","","Q3","SI3474DV-T1-BE3","SOIC_V-T1-BE3_VIS",1
+20,"","","TH1","10K NTC","R_0603_1608Metric",1
+21,"","","TP2","~","TestPoint_Pad_1.0x1.0mm",1
+22,"","","J2","Conn_02x05_Odd_Even","PinHeader_2x04_P2.54mm_Vertical",1
+23,"","","J3","Conn_02x05_Odd_Even","PinHeader_2x03_P2.54mm_Vertical",1

@@ -1,0 +1,27 @@
+"","Sourced","Placed","References","Value","Footprint","Quantity"
+1,"","","C1, C2, C3, C4","0.1uF 100V 0603","C_0603_1608Metric",4
+2,"","","C8","0.1uF 25V 0603","C_0603_1608Metric",1
+3,"","","R18, R20, R22, R28, R30, R32","5R 0603","R_0603_1608Metric",6
+4,"","","R11, R12, R13, R14","RES 0.002 OHM 1% 5W 2512","R_2512_6332Metric",4
+5,"","","R35, R41, R42","100R 0603","R_0603_1608Metric",3
+6,"","","R9, R10","1K","R_2512_6332Metric",2
+7,"","","R33, R34","1M 0603","R_0603_1608Metric",2
+8,"","","R4","0R","R_0805_2012Metric",1
+9,"","","R15","10R 0603","R_0603_1608Metric",1
+10,"","","R17","10M 0603","R_0603_1608Metric",1
+11,"","","R26","560R","R_2512_6332Metric",1
+12,"","","R36","91R 0603","R_0603_1608Metric",1
+13,"","","R38","0R 0603","R_0603_1608Metric",1
+14,"","","D1","TVS DIODE 70VWM 113VC DO214AA","D_SMB",1
+15,"","","D3","DIODE ZENER 16V 500MW SOD123","D_SOD-123",1
+16,"","","D5","Diode Standard 100 V 1A Surface Mount SMA (DO-214AC)","D_SMA",1
+17,"","","D6","Diode Standard 200 V 1A Surface Mount SOD-123FL","D_SOD-123F",1
+18,"","","U2","UCC27524AD","SOIC-8_3.9x4.9mm_P1.27mm",1
+19,"","","Q5, Q7, Q9, Q12, Q14, Q16","IAUCN10S7N021","INF-PG-TDSON-8-33-V",6
+20,"","","FD1, FD2","Fiducial","Fiducial_1mm_Mask2mm",2
+21,"","","TP1, TP3","~","TestPoint_Pad_1.0x1.0mm",2
+22,"","","N1","Net tie","NetTie-2_SMD_Pad2.0mm",1
+23,"","","Q17","TRANS PNP 100V 2A SOT-223","SOT-223",1
+24,"","","Q18","SQ2325ES-T1_GE3","SOT-23",1
+25,"","","J1","Conn_01x12","L01FA12C",1
+26,"","","J4","Conn_01x02","JST_EH_S2B-EH_1x02_P2.50mm_Horizontal",1

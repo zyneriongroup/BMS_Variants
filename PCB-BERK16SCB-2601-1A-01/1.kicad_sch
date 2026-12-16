@@ -1,0 +1,313 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "508ff095-5b9d-481c-a930-9676a8bdcc98")
+	(paper "A4")
+	(title_block
+		(title "PCB-BERK16SCB-2601-1A-01")
+		(date "2025-12-30")
+		(rev "REV1A")
+		(company "Bacancy Systems Pvt Ltd")
+	)
+	(lib_symbols)
+	(text "2."
+		(exclude_from_sim no)
+		(at 53.975 59.055 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "214954ad-1b55-4358-880c-11a1c0c4a58a")
+	)
+	(text "DESCRIPTION"
+		(exclude_from_sim no)
+		(at 177.8 43.815 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "5aba8691-2920-4757-81d4-9bfcc008f660")
+	)
+	(text "30-12-2025"
+		(exclude_from_sim no)
+		(at 87.376 49.276 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "78d0241a-6baa-4727-9a1b-ab985c0f2e96")
+	)
+	(text "5"
+		(exclude_from_sim no)
+		(at 53.975 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7941b7ec-114a-4b24-a0e0-052c91fa63b1")
+	)
+	(text "REVISION"
+		(exclude_from_sim no)
+		(at 102.87 43.815 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ad73aa9-87b6-4771-b101-4b628cf1b267")
+	)
+	(text "1A-01"
+		(exclude_from_sim no)
+		(at 109.474 50.038 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d8db40c-a596-45e3-b77c-6fcc11b0af9a")
+	)
+	(text "\n\n 		-- Intial Release\n\n\n		"
+		(exclude_from_sim no)
+		(at 121.92 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99a6971e-6e15-4cfa-89ae-6e9a9ab8ebfd")
+	)
+	(text "3."
+		(exclude_from_sim no)
+		(at 53.975 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4d737e9-8bb1-403b-9a98-0a8666d2a4b9")
+	)
+	(text "1."
+		(exclude_from_sim no)
+		(at 54.0492 51.1208 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c218548a-7e54-45ab-8a2d-44079835cc40")
+	)
+	(text "Revision History"
+		(exclude_from_sim no)
+		(at 113.665 32.385 0)
+		(effects
+			(font
+				(size 5 5)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb009b99-4961-4217-8678-0a3143adfa31")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 53.975 78.105 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9b2c7d0-dd4b-4a8f-ae6b-78592aa2f3d1")
+	)
+	(text "SR.NO."
+		(exclude_from_sim no)
+		(at 47.6992 43.5008 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7f3be93-ea18-4fdf-a046-1557c21ff830")
+	)
+	(text "DATE"
+		(exclude_from_sim no)
+		(at 75.565 43.815 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff39f0a7-ff89-4005-8c83-beff8d33e825")
+	)
+	(polyline
+		(pts
+			(xy 45.72 38.1) (xy 259.08 38.1)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "0c571b9b-86ba-431e-895f-49b54d74dbff")
+	)
+	(polyline
+		(pts
+			(xy 45.72 45.085) (xy 259.08 45.085)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "0e74089c-3bf1-4a6b-b8fe-13409cf8ed15")
+	)
+	(polyline
+		(pts
+			(xy 146.685 34.29) (xy 173.355 34.29)
+		)
+		(stroke
+			(width 0.508)
+			(type dash)
+		)
+		(uuid "19cafbf2-1492-4a4f-85f0-3fd3ce4c4489")
+	)
+	(polyline
+		(pts
+			(xy 45.72 84.455) (xy 259.08 84.455)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "5c9fcd17-4067-40b6-9cf4-5c77a243ba4e")
+	)
+	(polyline
+		(pts
+			(xy 45.72 38.1) (xy 45.72 156.21)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "648f0247-59b3-4536-a27b-a75b1920e2a8")
+	)
+	(polyline
+		(pts
+			(xy 115.57 34.29) (xy 146.685 34.29)
+		)
+		(stroke
+			(width 0.508)
+			(type dash)
+		)
+		(uuid "8185d2ee-664d-432d-8b89-eb4d51e09860")
+	)
+	(polyline
+		(pts
+			(xy 128.27 38.1) (xy 128.27 156.21)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "930cdb25-8e49-477b-9c36-1af627cd8c95")
+	)
+	(polyline
+		(pts
+			(xy 45.72 62.23) (xy 259.08 62.23)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "9b76b7de-5617-44d1-ace0-7d47dba47475")
+	)
+	(polyline
+		(pts
+			(xy 45.72 71.12) (xy 259.08 71.12)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "a34e306f-e460-4174-8a5e-dc013fd26af9")
+	)
+	(polyline
+		(pts
+			(xy 66.04 38.1) (xy 66.04 156.21)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "b7a32cf0-1db2-4746-bf54-e66262b09972")
+	)
+	(polyline
+		(pts
+			(xy 45.72 102.235) (xy 259.08 102.235)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "beec03b0-ded7-45e6-97f6-d146ff53a779")
+	)
+	(polyline
+		(pts
+			(xy 45.72 52.705) (xy 259.08 52.705)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "d58e33e3-7b0b-485d-a631-7d4b39828714")
+	)
+	(polyline
+		(pts
+			(xy 96.52 38.1) (xy 96.52 156.21)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "e2cbc441-3eb0-48b7-b2f5-d393149ada6d")
+	)
+	(polyline
+		(pts
+			(xy 45.72 156.21) (xy 259.08 156.21)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "e59a394b-476b-4bd3-85ea-302da2ec3741")
+	)
+	(polyline
+		(pts
+			(xy 259.08 156.21) (xy 259.08 38.1)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "fa764bcf-a88f-4c7c-9c83-e6b5ce8289d3")
+	)
+)
